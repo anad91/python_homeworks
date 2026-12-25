@@ -22,7 +22,7 @@ print("\nდავალება N2: გამრავლების ტა�
 for i in range(1, 11):
     for j in range(1, 11):
         print(f"{i} * {j} = {i * j}")
-    print()  # Adds a blank line after each multiplication table for better readability
+    print()
 
 
 #3. ჩავთვალოთ რომ გვაქვს აპარატი, რომელშიც უნდა გადავიხადოთ რაღაც სერვისის გადასახადი, რომლის ღირებულებაც არის 50 ლარი,
